@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aura Booth</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+      <button id="home-btn">
+  ⌂ home
+</button>
+    <!-- Landing Page -->
+    <div id="landing-page">
+      <img src="landing-page.png" alt="Illustrated Aura Photobooth landing page">
+
+      <button id="enter-btn">
+        enter booth
+      </button>
+    </div>
+
+    <!-- Hidden camera video source -->
+    <video id="cam-src" autoplay playsinline muted></video>
+
+    <div id="flash"></div>
+    <div id="notif"></div>
+
+    <!-- Aura Booth UI -->
+    <div id="ui">
+      <div id="panel">
+        <div class="panel-title">✦ aura booth ✦</div>
+        <div class="panel-sub">capture your energy</div>
+
+        <button id="cam-btn">◎ enable camera</button>
+
+        <div class="ctrl-box">
+          <div class="ctrl-label">emotion preset</div>
+          <div id="preset-grid"></div>
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-row">
+            <span class="ctrl-label">intensity</span>
+            <span class="ctrl-val" id="lbl-intensity">88%</span>
+          </div>
+          <input type="range" id="sl-intensity" min="0" max="100" value="88">
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-row">
+            <span class="ctrl-label">vibration</span>
+            <span class="ctrl-val" id="lbl-vibration">medium</span>
+          </div>
+          <input type="range" id="sl-vibration" min="0" max="100" value="45">
+          <canvas id="vib-wave"></canvas>
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-row">
+            <span class="ctrl-label">aura opacity</span>
+            <span class="ctrl-val" id="lbl-opacity">95%</span>
+          </div>
+          <input type="range" id="sl-opacity" min="10" max="100" value="95">
+        </div>
+
+        <div class="ctrl-box">
+          <div class="ctrl-label">aura blend</div>
+          <div id="blend-grid"></div>
+        </div>
+
+        <button id="capture-btn">
+          <span>◉</span>
+          <span>capture aura</span>
+        </button>
+      </div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
